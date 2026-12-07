@@ -1,0 +1,343 @@
+{
+ "n_in_scope": 25,
+ "n_out_of_scope": 8,
+ "threshold": 0.3,
+ "model": "sentence-transformers/all-MiniLM-L6-v2",
+ "hit_at_1": 1.0,
+ "hit_at_3": 1.0,
+ "refusal_accuracy": 0.875,
+ "false_refusal_rate": 0.0,
+ "avg_latency_ms": 8.638033339979522,
+ "rows": [
+  {
+   "q": "How many days of annual leave do employees get?",
+   "doc": "handbook.md",
+   "section": "Annual Leave",
+   "top_score": 0.678,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "handbook.md / Annual Leave"
+  },
+  {
+   "q": "What are the core working hours?",
+   "doc": "handbook.md",
+   "section": "Working Hours",
+   "top_score": 0.705,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "handbook.md / Working Hours"
+  },
+  {
+   "q": "When do I need a doctor's note for sick leave?",
+   "doc": "handbook.md",
+   "section": "Sick Leave",
+   "top_score": 0.763,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "handbook.md / Sick Leave"
+  },
+  {
+   "q": "How many days can I work remotely?",
+   "doc": "handbook.md",
+   "section": "Remote Work",
+   "top_score": 0.674,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "handbook.md / Remote Work"
+  },
+  {
+   "q": "How long is parental leave for primary caregivers?",
+   "doc": "handbook.md",
+   "section": "Parental Leave",
+   "top_score": 0.856,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "handbook.md / Parental Leave"
+  },
+  {
+   "q": "What is the daily meal cap while travelling?",
+   "doc": "handbook.md",
+   "section": "Expenses",
+   "top_score": 0.368,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "handbook.md / Expenses"
+  },
+  {
+   "q": "How much is the yearly learning budget?",
+   "doc": "handbook.md",
+   "section": "Learning Budget",
+   "top_score": 0.788,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "handbook.md / Learning Budget"
+  },
+  {
+   "q": "When are performance reviews held?",
+   "doc": "handbook.md",
+   "section": "Performance Reviews",
+   "top_score": 0.681,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "handbook.md / Performance Reviews"
+  },
+  {
+   "q": "What overtime rate do warehouse staff get?",
+   "doc": "handbook.md",
+   "section": "Overtime",
+   "top_score": 0.775,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "handbook.md / Overtime"
+  },
+  {
+   "q": "Who do I talk to about a conduct concern?",
+   "doc": "handbook.md",
+   "section": "Reporting Concerns",
+   "top_score": 0.61,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "handbook.md / Reporting Concerns"
+  },
+  {
+   "q": "How many days do I have to return an order?",
+   "doc": "returns.md",
+   "section": "Return Window",
+   "top_score": 0.606,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "returns.md / Return Window"
+  },
+  {
+   "q": "Can I return perishable goods?",
+   "doc": "returns.md",
+   "section": "Non-Returnable Items",
+   "top_score": 0.677,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "returns.md / Non-Returnable Items"
+  },
+  {
+   "q": "How long do refunds take?",
+   "doc": "returns.md",
+   "section": "Refund Timing",
+   "top_score": 0.693,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "returns.md / Refund Timing"
+  },
+  {
+   "q": "How soon must I report damaged goods?",
+   "doc": "returns.md",
+   "section": "Damaged Goods",
+   "top_score": 0.685,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "returns.md / Damaged Goods"
+  },
+  {
+   "q": "What does return shipping cost?",
+   "doc": "returns.md",
+   "section": "Return Shipping",
+   "top_score": 0.754,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "returns.md / Return Shipping"
+  },
+  {
+   "q": "Is there a restocking fee for electronics?",
+   "doc": "returns.md",
+   "section": "Restocking Fee",
+   "top_score": 0.683,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "returns.md / Restocking Fee"
+  },
+  {
+   "q": "How many free exchanges per order?",
+   "doc": "returns.md",
+   "section": "Exchanges",
+   "top_score": 0.693,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "returns.md / Exchanges"
+  },
+  {
+   "q": "What is the minimum password length?",
+   "doc": "security.md",
+   "section": "Passwords",
+   "top_score": 0.587,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "security.md / Passwords"
+  },
+  {
+   "q": "Do admins need special MFA?",
+   "doc": "security.md",
+   "section": "Multi-Factor Authentication",
+   "top_score": 0.692,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "security.md / Multi-Factor Authentication"
+  },
+  {
+   "q": "After how many minutes must laptops auto-lock?",
+   "doc": "security.md",
+   "section": "Device Policy",
+   "top_score": 0.644,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "security.md / Device Policy"
+  },
+  {
+   "q": "How quickly must I report phishing?",
+   "doc": "security.md",
+   "section": "Phishing",
+   "top_score": 0.704,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "security.md / Phishing"
+  },
+  {
+   "q": "Who do I email about a security incident?",
+   "doc": "security.md",
+   "section": "Incident Response",
+   "top_score": 0.497,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "security.md / Incident Response"
+  },
+  {
+   "q": "What are the data classification levels?",
+   "doc": "security.md",
+   "section": "Data Classification",
+   "top_score": 0.479,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "security.md / Data Classification"
+  },
+  {
+   "q": "How fast is access revoked when someone leaves?",
+   "doc": "security.md",
+   "section": "Access Reviews",
+   "top_score": 0.623,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "security.md / Access Reviews"
+  },
+  {
+   "q": "Do I need a VPN on public Wi-Fi?",
+   "doc": "security.md",
+   "section": "Public Wi-Fi",
+   "top_score": 0.729,
+   "answered": true,
+   "hit1": true,
+   "hit3": true,
+   "top1": "security.md / Public Wi-Fi"
+  },
+  {
+   "q": "What is the CEO's favourite colour?",
+   "doc": null,
+   "section": null,
+   "top_score": 0.126,
+   "answered": false,
+   "hit1": false,
+   "hit3": false,
+   "top1": "returns.md / Exchanges"
+  },
+  {
+   "q": "How do I bake sourdough bread?",
+   "doc": null,
+   "section": null,
+   "top_score": 0.042,
+   "answered": false,
+   "hit1": false,
+   "hit3": false,
+   "top1": "handbook.md / Expenses"
+  },
+  {
+   "q": "What is the capital of Australia?",
+   "doc": null,
+   "section": null,
+   "top_score": 0.118,
+   "answered": false,
+   "hit1": false,
+   "hit3": false,
+   "top1": "returns.md / Exchanges"
+  },
+  {
+   "q": "What is Northwind's stock price?",
+   "doc": null,
+   "section": null,
+   "top_score": 0.387,
+   "answered": true,
+   "hit1": false,
+   "hit3": false,
+   "top1": "returns.md / Return Window"
+  },
+  {
+   "q": "Who won the last football World Cup?",
+   "doc": null,
+   "section": null,
+   "top_score": 0.066,
+   "answered": false,
+   "hit1": false,
+   "hit3": false,
+   "top1": "security.md / Device Policy"
+  },
+  {
+   "q": "How do I reset my home router?",
+   "doc": null,
+   "section": null,
+   "top_score": 0.149,
+   "answered": false,
+   "hit1": false,
+   "hit3": false,
+   "top1": "security.md / Passwords"
+  },
+  {
+   "q": "What is the company's Mars expansion plan?",
+   "doc": null,
+   "section": null,
+   "top_score": 0.204,
+   "answered": false,
+   "hit1": false,
+   "hit3": false,
+   "top1": "handbook.md / Remote Work"
+  },
+  {
+   "q": "Explain quantum computing.",
+   "doc": null,
+   "section": null,
+   "top_score": 0.127,
+   "answered": false,
+   "hit1": false,
+   "hit3": false,
+   "top1": "security.md / Data Classification"
+  }
+ ]
+}
