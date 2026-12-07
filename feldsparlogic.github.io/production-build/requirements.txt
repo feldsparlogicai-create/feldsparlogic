@@ -1,0 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+gradio>=4.44
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+pypdf>=4.0
+pyyaml>=6.0
+transformers>=4.40
+torch
